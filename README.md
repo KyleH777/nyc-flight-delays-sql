@@ -2,7 +2,7 @@
 
 What makes flights out of New York late? I used PostgreSQL to analyze 435,352 real flights from JFK, LaGuardia and Newark in 2023.
 
-**Built with:** PostgreSQL 16 and GitHub Actions
+**Built with:** PostgreSQL 16, GitHub Actions, and Claude
 
 ## What I found
 
